@@ -24,11 +24,11 @@ function CartContext({children}) {
         })
     }
 
-    // const updateCart = (qty,id) => {
-    //     setCart( (prv) => {
-    //          return prv.map( item => item.id === id ? {...item, qty} : item);
-    //     })
-    // }
+    const updateCart = (qty,id) => {
+        setCart( (prv) => {
+             return prv.map( item => item.id === id ? {...item, qty} : item);
+        })
+    }
 
     return <cartContext.Provider value={{cart,addToCart, removeFromCart}}>
         {children}
