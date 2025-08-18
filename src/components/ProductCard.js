@@ -11,7 +11,7 @@ export const ProductCard = (props) => {
   const { image, title, price, inStock, discount,id } = props.product;
   return (
     <div className="card h-100 shadow-sm" >
-      <img src={image} className="card-img-top" alt="..." />
+      <img src={image} className="card-img-top" alt="..." style={{width:"100%", height:"300px", objectFit:"contain"}} />
       <div className="card-body text-center d-flex flex-column justify-content-between">
 
         {/* Sale badge */}
